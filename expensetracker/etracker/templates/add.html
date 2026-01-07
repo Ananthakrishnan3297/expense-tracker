@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Expense</title>
+</head>
+<body>
+    <h2>Add Daily Expense</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+        Amount: <input type="number" name="amount" required><br><br>
+        Description: <input type="text" name="description" required><br><br>
+        Date: <input type="date" name="date" required><br><br>
+        <button type="submit">Add Expense</button>
+    </form>
+
+    <br>
+    <a href="/list/">View Expenses</a>
+</body>
+</html>
